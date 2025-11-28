@@ -1,0 +1,62 @@
+[
+    {
+      "id": "b1793e11-85f1-47f4-b836-ddc21dd8991e",
+      "title": "Paris police chase over running of red light ends in pileup",
+      "description": "A police chase in Paris after a driver ran a red light resulted in a multi-vehicle pileup near the city center.",
+      "url": "https://www.example.com/paris-police-chase",
+      "publication_date": "2025-03-24T11:08:11Z",
+      "source_name": "DW",
+      "category": ["General", "Crime"],
+      "relevance_score": 0.51,
+      "latitude": 48.8566,
+      "longitude": 2.3522
+    },
+    {
+      "id": "a2793e22-95f2-57f5-c937-edd32ee9112f",
+      "title": "New Technology Breakthrough in Silicon Valley",
+      "description": "Researchers in Palo Alto have announced a major breakthrough in quantum computing technology.",
+      "url": "https://www.example.com/quantum-breakthrough",
+      "publication_date": "2025-03-25T09:15:00Z",
+      "source_name": "Tech News",
+      "category": ["Technology", "Science"],
+      "relevance_score": 0.89,
+      "latitude": 37.4419,
+      "longitude": -122.1430
+    },
+    {
+      "id": "c3794e33-85f3-67f6-d848-fee43ff0223g",
+      "title": "Business Markets Show Strong Growth",
+      "description": "Global markets experienced significant growth following positive economic indicators from major economies.",
+      "url": "https://www.example.com/markets-growth",
+      "publication_date": "2025-03-23T14:30:00Z",
+      "source_name": "Business Times",
+      "category": ["Business", "Finance"],
+      "relevance_score": 0.72,
+      "latitude": 40.7128,
+      "longitude": -74.0060
+    },
+    {
+      "id": "d4795e44-95f4-77f7-e959-0ff54ff1334h",
+      "title": "Sports Championship Finals This Weekend",
+      "description": "The national sports championship finals are set to take place this weekend with record attendance expected.",
+      "url": "https://www.example.com/sports-finals",
+      "publication_date": "2025-03-22T16:45:00Z",
+      "source_name": "Sports Daily",
+      "category": ["Sports"],
+      "relevance_score": 0.65,
+      "latitude": 34.0522,
+      "longitude": -118.2437
+    },
+    {
+      "id": "e5796e55-85f5-87f8-fa6a-1gg65ff2445i",
+      "title": "Climate Change Conference Concludes with New Agreements",
+      "description": "International climate change conference ends with new commitments from participating nations.",
+      "url": "https://www.example.com/climate-agreements",
+      "publication_date": "2025-03-21T10:20:00Z",
+      "source_name": "Environmental News",
+      "category": ["Environment", "Politics"],
+      "relevance_score": 0.78,
+      "latitude": 51.5074,
+      "longitude": -0.1278
+    }
+  ]
